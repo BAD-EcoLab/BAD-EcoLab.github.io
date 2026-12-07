@@ -10,6 +10,8 @@ nocite: |
      Papers in review are listed by hand below. Once one is published,
      delete it here and add it to references.bib. -->
 
+For full publication lists, please see lab member CVs linked on the [People](people.qmd) tab.
+
 ## In review
 
 - Bolas, E. C., M. Dickie, E. Schoenborn, K. L. Calhoun, Z. L. Steel, E. G. Ritchie, R. M. Newsome, A. T. Ford, A. Sih, and J. A. Smith. "The synergistic effects of extreme fires and biodiversity threats on predator-prey interactions."
