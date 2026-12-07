@@ -10,6 +10,7 @@ lab-members:
   - "McTigue, L. E."
   - "Boone, H. M."
   - "van den Bosch, M."
+  - "Bolas, E. C."
 nocite: |
   @*
 ---
@@ -30,7 +31,7 @@ Names in **bold** are current or past lab members. For full publication lists, p
 
 ## In review
 
-- Bolas, E. C., M. Dickie, E. Schoenborn, K. L. Calhoun, **Z. L. Steel**, E. G. Ritchie, R. M. Newsome, A. T. Ford, A. Sih, and J. A. Smith. "The synergistic effects of extreme fires and biodiversity threats on predator-prey interactions."
+- **Bolas, E. C.**, M. Dickie, E. Schoenborn, K. L. Calhoun, **Z. L. Steel**, E. G. Ritchie, R. M. Newsome, A. T. Ford, A. Sih, and J. A. Smith. "The synergistic effects of extreme fires and biodiversity threats on predator-prey interactions."
 - **Steel, Z. L.**, **H. M. Boone**, **L. McTigue**, V. Stein Foster, **M. van den Bosch**, A. N. Stillman, C. D. Cappello, M. Ditmer, and E. J. Francis. "Range-wide effects of vegetation management on a rapidly declining woodland bird species."
 - **Boone, H. M.**, **M. van den Bosch**, A. Stillman, E. Francis, M. Ditmer, and **Z. L. Steel**. "Implications of active forest management for western U.S. birds."
 
