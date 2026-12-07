@@ -1,22 +1,39 @@
 ---
-title: "Publications"
+title: "Lab Publications"
 bibliography: references.bib
+csl: newest-first.csl
+citeproc: false
+filters:
+  - bold-lab-members.lua
+lab-members:
+  - "Steel, Z. L."
+  - "McTigue, L. E."
+  - "Boone, H. M."
+  - "van den Bosch, M."
+  - "Bolas, E. C."
 nocite: |
   @*
 ---
 
 <!-- Published papers are generated automatically from references.bib.
      To add one, add a BibTeX entry to that file; no need to edit this page.
-     Papers in review are listed by hand below. Once one is published,
-     delete it here and add it to references.bib. -->
+     Papers in review are listed by hand below (bold lab members by hand there). Once one is published,
+     delete it here and add it to references.bib.
 
-For full publication lists, please see lab member CVs linked on the [People](people.qmd) tab.
+     Author lists: for papers with 7+ authors, list the first three, then
+     "and others" (shown as "et al."), unless that would hide a lab member;
+     in that case list every author.
+
+     Bolded names: lab members listed under `lab-members` above are bolded
+     automatically. Add new lab members there (and on the People page). -->
+
+Names in **bold** are current or past lab members. For full publication lists, please see lab member CVs linked on the [People](people.qmd) tab.
 
 ## In review
 
-- Bolas, E. C., M. Dickie, E. Schoenborn, K. L. Calhoun, Z. L. Steel, E. G. Ritchie, R. M. Newsome, A. T. Ford, A. Sih, and J. A. Smith. "The synergistic effects of extreme fires and biodiversity threats on predator-prey interactions."
-- Steel, Z. L., H. M. Boone, L. McTigue, V. Stein Foster, M. van den Bosch, A. N. Stillman, C. D. Cappello, M. Ditmer, and E. J. Francis. "Range-wide effects of vegetation management on a rapidly declining woodland bird species."
-- Boone, H. M., M. van den Bosch, A. Stillman, E. Francis, M. Ditmer, and Z. L. Steel. "Implications of active forest management for western U.S. birds."
+- **Bolas, E. C.**, M. Dickie, E. Schoenborn, K. L. Calhoun, **Z. L. Steel**, E. G. Ritchie, R. M. Newsome, A. T. Ford, A. Sih, and J. A. Smith. "The synergistic effects of extreme fires and biodiversity threats on predator-prey interactions."
+- **Steel, Z. L.**, **H. M. Boone**, **L. McTigue**, V. Stein Foster, **M. van den Bosch**, A. N. Stillman, C. D. Cappello, M. Ditmer, and E. J. Francis. "Range-wide effects of vegetation management on a rapidly declining woodland bird species."
+- **Boone, H. M.**, **M. van den Bosch**, A. Stillman, E. Francis, M. Ditmer, and **Z. L. Steel**. "Implications of active forest management for western U.S. birds."
 
 ## Published
 
