@@ -104,9 +104,10 @@ end
 
 local function Div(div)
   if div.classes:includes("csl-entry") then
+    -- walk every list of inlines, since newer pandoc versions wrap the
+    -- author names in a Span inside the paragraph
     return div:walk({
-      Para = function(p) p.content = bold_inlines(p.content); return p end,
-      Plain = function(p) p.content = bold_inlines(p.content); return p end,
+      Inlines = function(inl) return bold_inlines(inl) end,
     })
   end
 end
