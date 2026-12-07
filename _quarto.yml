@@ -14,8 +14,8 @@ website:
         text: People
       # - href: research.qmd
       #   text: Projects
-      # - href: publications.qmd
-      #   text: Publications
+      - href: publications.qmd
+        text: Publications
       # - href: news.qmd
       #   text: News
       - href: photogallery.qmd
