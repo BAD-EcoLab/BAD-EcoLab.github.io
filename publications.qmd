@@ -1,6 +1,7 @@
 ---
-title: "Publications"
+title: "Lab Publications"
 bibliography: references.bib
+csl: newest-first.csl
 nocite: |
   @*
 ---
