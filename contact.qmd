@@ -12,3 +12,10 @@ Position summary: We are seeking a postdoctoral researcher interested in wildlif
 
 The quantitative ecologist will be hired through the Department of Fish, Wildlife and Conservation Biology at Colorado State University (CSU) and have dual affiliations with CSU and the US Forest Service Rocky Mountain Research Station (RMRS). The individual will be supervised by Dr. Zack Steel (RMRS) and Dr. Caitlin Wells (CSU) and will collaborate closely with a network of federal and academic scientists in Colorado and across the US. 
 
+
+<!-- Banner: keep this as the LAST thing on the page.
+     Add or edit any opportunity text ABOVE this comment. -->
+
+::: {style="clear: both; margin-top: 2.5rem;"}
+![](images/biodiversity-banner.jpg){.img-fluid fig-alt="Collage of lab study species, including a saw-whet owl, tree frog, hummingbird, bobcat and snake, with Colorado State University and US Forest Service logos." style="border-radius: 8px;"}
+:::
