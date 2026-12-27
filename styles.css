@@ -40,6 +40,12 @@
   border-radius: 8px;
 }
 
+/* Slides are cropped to the middle of the photo by default. For a portrait
+   photo that loses a face, move the crop: 0% keeps the top, 100% the bottom. */
+#lab-gallery .carousel-item img[src$="IMG_2282.jpg"] {
+  object-position: 50% 14%;
+}
+
 /* Bootstrap hides carousel captions below the md breakpoint; show them at
    every width, and add a scrim so text stays readable over bright photos. */
 #lab-gallery .carousel-caption {
